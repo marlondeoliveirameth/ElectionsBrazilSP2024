@@ -6,4 +6,4 @@ O estudo utiliza a base de resultados eleitorais das eleições de 2024 em São 
 
 Dados disponibilizados pelo TSE em: https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_partido_munzona/votacao_partido_munzona_2024.zip
 
-![image](https://github.com/user-attachments/assets/830d6c2e-1819-4c4c-a481-04d5fa3aec90)
+![image](https://github.com/user-attachments/assets/fb04edcb-f134-4f15-9b5a-afea3f2d147a)
